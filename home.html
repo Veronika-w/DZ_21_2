@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <style>
+    .sidebar {
+      background-color: black;
+      color: white;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .card_param {
+      width: 30rem;
+      margin-top: 20px;
+      margin-left: 50px
+    }
+</style>
+  <body>
+     <div class="container-fluid">
+        <div class="row">
+            <div class="bg-dark text-white p-3" style="width: 250px; height: 100vh;">
+            <h4>Меню</h4>
+                <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a class="nav-link active text-white bg-primary" href="home.html">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="category.html">Категории</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="catalog.html">Заказы</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="contact.html">Контакты</a>
+                </li>
+            </ul>
+                <div class="dropdown mt-auto">
+                  <a class="btn btn-secondary dropdown-toggle w-100" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Пользователь
+                  </a>
+                  <ul class="dropdown-menu ">
+                    <li><a class="dropdown-item" href="#">Профиль</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Выход</a></li>
+                  </ul>
+                </div>
+            </div>
+            <div class="col-10">
+                <h1 class="text-center mt-3">Главная</h1>
+                <h6 class="text-center">Вы находитесь на сайте, предназначенном для продажи товаров</h6>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+              <div class="col">
+                <div class="col-6 text-center mt-3">
+                        <div class="card">
+                          <h5 class="card-header">Товар 1</h5>
+                          <div class="card-body">
+                            <h4 class="card-title">$100</h4>
+                              </div>
+                            <p class="">10 users included, 2 GB of storage, Email support, Help center access</p>
+                            <button type="button" class="btn btn-outline-primary">Купить</button>
+                          </div>
+                        </div>
+              </div>
+              <div class="col">
+                <div class="col-6 text-center mt-3">
+                        <div class="card">
+                          <h5 class="card-header">Товар 1</h5>
+                          <div class="card-body">
+                            <h4 class="card-title">$100</h4>
+                              </div>
+                            <p class="card-text">10 users included, 2 GB of storage, Email support, Help center access</p>
+                            <button type="button" class="btn btn-outline-primary">Купить</button>
+                          </div>
+                        </div>
+              </div>
+              <div class="col">
+                <div class="col-6 text-center mt-3">
+                        <div class="card">
+                          <h5 class="card-header">Товар 1</h5>
+                          <div class="card-body">
+                            <h4 class="card-title">$100</h4>
+                              </div>
+                            <p class="card-text">10 users included, 2 GB of storage, Email support, Help center access</p>
+                            <button type="button" class="btn btn-outline-primary">Купить</button>
+                          </div>
+                        </div>
+                  </div>
+                </div>
+                </div>
+            </div>
+         </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js">
+</script>
+  </body>
+</html>
+
+
+
+
